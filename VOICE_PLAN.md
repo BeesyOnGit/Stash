@@ -69,7 +69,7 @@ In `huddle_api/deploy/docker-compose.yml`, add a `livekit` service:
   - `turn: { enabled: true, udp_port: 3478 }` for hard networks. TURN over TLS (5349) needs a domain plus a certificate; add it if mobile networks fail.
   - `room: { empty_timeout: 300 }`, to match `EMPTY_TTL_SECS`.
 - **Ports to open on the VPS:** 7881/tcp, 7882/udp, 3478/udp.
-- **Signalling:** 7880 must be **wss**. Serve it through the reverse proxy (Caddy or Nginx) at its own host, e.g. `voice.inovsoft.online`, next to `huddle.inovsoft.online`.
+- **Signalling:** 7880 must be **wss**. Serve it through the reverse proxy (Caddy or Nginx) at its own host, e.g. `voice.samysahraoui.com`, next to `huddle.samysahraoui.com`.
 - **`.env.production.example`:** add `LIVEKIT_API_KEY`, `LIVEKIT_API_SECRET` and `LIVEKIT_URL` (the public `wss://` URL). The API and LiveKit read the same key and secret.
 - **`deploy.sh`:** also `docker compose pull livekit`, and health-check it (`http://127.0.0.1:7880` answers `OK`).
 

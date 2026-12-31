@@ -7,6 +7,10 @@ when offering the update/.
 Add a `## x.y.z` section before tagging `vx.y.z`. The text can be edited
 later on GitHub (Releases → Edit) without rebuilding.
 
+## 1.3.9
+
+- **New home for huddles:** huddles and voice chat now run at `huddle.samysahraoui.com` and `voice.samysahraoui.com`. Update stash on all your devices, and ask your friends to update too, so you can all join the same huddles.
+
 ## 1.3.8
 
 - **No more hiccups when adding songs:** adding, removing or reordering songs in a huddle no longer pauses or stutters the song that's playing for everyone.
