@@ -206,7 +206,9 @@ jobs:
           cache: npm
           cache-dependency-path: desktop/package-lock.json
 
-      - uses: dtolnay/rust-toolchain@stable
+      # Pinned: Rust 1.100 changed the build folder layout, which breaks ort-sys
+      # 2.0.0-rc.12 (copy-dylibs) on Windows. Unpin once ort is updated.
+      - uses: dtolnay/rust-toolchain@1.99.0
         with:
           targets: ${{ matrix.rust-targets }}
 
